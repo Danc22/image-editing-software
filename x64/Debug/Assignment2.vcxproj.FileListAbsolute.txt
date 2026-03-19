@@ -1,0 +1,4 @@
+C:\Users\Daniel Clarke.000\source\repos\Comp Graphics\Assignment2\x64\Debug\Assignment2.vcxproj.AssemblyReference.cache
+C:\Users\Daniel Clarke.000\source\repos\Comp Graphics\Assignment2\x64\Debug\Assignme.7F47F2D2.Up2Date
+C:\Users\Daniel Clarke.000\source\repos\Comp Graphics\Assignment2\x64\Debug\Assignment2.UiForm.resources
+C:\Users\Daniel Clarke.000\source\repos\Comp Graphics\Assignment2\x64\Debug\Assignment2.vcxproj.GenerateResource.cache
